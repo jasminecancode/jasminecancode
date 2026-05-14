@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm Jasmine 👋
+IT Support Specialist with experience in SaaS support, troubleshooting, ticket management, and workflow optimization.
+Currently growing my skills in:
+- Cybersecurity
+- Networking
+- Systems Administration
+- Technical Support Engineering
 
-<!--
-**jasminecancode/jasminecancode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools & Platforms:
+- ServiceNow
+- Jira
+- Freshdesk
+- DataDog
+- Windows & Linux
+I'm passionate about solving problems, improving systems, and continuing to grow in tech.
